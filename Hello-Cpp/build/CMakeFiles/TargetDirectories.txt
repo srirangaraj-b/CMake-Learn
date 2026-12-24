@@ -1,3 +1,0 @@
-C:/Users/NGL PC/Desktop/CMake-Projects/Hello-Cpp/build/CMakeFiles/hello_cpp.dir
-C:/Users/NGL PC/Desktop/CMake-Projects/Hello-Cpp/build/CMakeFiles/edit_cache.dir
-C:/Users/NGL PC/Desktop/CMake-Projects/Hello-Cpp/build/CMakeFiles/rebuild_cache.dir
