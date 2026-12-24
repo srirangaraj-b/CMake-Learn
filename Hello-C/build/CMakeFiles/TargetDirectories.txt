@@ -1,0 +1,3 @@
+C:/Users/NGL PC/Desktop/CMake-Projects/Hello-C/build/CMakeFiles/hello.dir
+C:/Users/NGL PC/Desktop/CMake-Projects/Hello-C/build/CMakeFiles/edit_cache.dir
+C:/Users/NGL PC/Desktop/CMake-Projects/Hello-C/build/CMakeFiles/rebuild_cache.dir
